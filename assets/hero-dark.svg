@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Prabhu Kumar Yadav — Prabhu Labs">
+  <defs>
+    <radialGradient id="halo" cx="80%" cy="50%" r="42%">
+      <stop offset="0%" stop-color="#D98845" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#4EA88B" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#0C0D0F" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ribbonFade" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D98845" stop-opacity="0.1"/>
+      <stop offset="50%" stop-color="#D98845" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#4EA88B" stop-opacity="0.7"/>
+    </linearGradient>
+    <clipPath id="cardClip">
+      <rect width="1200" height="320" rx="18"/>
+    </clipPath>
+    <style>
+      .flow1 { stroke-dasharray: 95 260; animation: dashMove 5.8s linear infinite; }
+      .flow2 { stroke-dasharray: 65 280; animation: dashMove 7.2s linear infinite reverse; }
+      .flow3 { stroke-dasharray: 120 240; animation: dashMove 6.4s linear infinite; }
+      .beacon { animation: pulseBeat 2.8s ease-in-out infinite; transform-origin: 64px 56px; }
+      .logoTrace { stroke-dasharray: 420; stroke-dashoffset: 420; animation: drawIn 1.8s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+      .roleCycle1 { opacity: 0; animation: cycle 12s infinite 0s; }
+      .roleCycle2 { opacity: 0; animation: cycle 12s infinite 3s; }
+      .roleCycle3 { opacity: 0; animation: cycle 12s infinite 6s; }
+      .roleCycle4 { opacity: 0; animation: cycle 12s infinite 9s; }
+      .drift { animation: floatY 6.5s ease-in-out infinite; }
+      @keyframes dashMove {
+        from { stroke-dashoffset: 355; }
+        to { stroke-dashoffset: 0; }
+      }
+      @keyframes pulseBeat {
+        0%, 100% { opacity: 1; transform: scale(1); }
+        50% { opacity: 0.45; transform: scale(1.25); }
+      }
+      @keyframes drawIn {
+        to { stroke-dashoffset: 0; }
+      }
+      @keyframes floatY {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-6px); }
+      }
+      @keyframes cycle {
+        0% { opacity: 0; transform: translateY(8px); }
+        5%, 22% { opacity: 1; transform: translateY(0px); }
+        27%, 100% { opacity: 0; transform: translateY(-8px); }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect width="1200" height="320" fill="#0C0D0F"/>
+    <rect width="1200" height="320" fill="url(#halo)"/>
+
+    <!-- Sculptural interlocking optical glass ribbons on right -->
+    <g class="drift" fill="none" stroke-linecap="round">
+      <path d="M 730 290 C 810 175, 920 260, 1020 135 C 1090 48, 1140 85, 1230 30" stroke="#25282D" stroke-width="18" stroke-opacity="0.55"/>
+      <path d="M 760 40 C 860 120, 880 250, 1015 225 C 1110 208, 1150 120, 1235 160" stroke="#25282D" stroke-width="12" stroke-opacity="0.5"/>
+      <path d="M 730 290 C 810 175, 920 260, 1020 135 C 1090 48, 1140 85, 1230 30" stroke="url(#ribbonFade)" stroke-width="2.2" class="flow1"/>
+      <path d="M 760 40 C 860 120, 880 250, 1015 225 C 1110 208, 1150 120, 1235 160" stroke="#F4F1EA" stroke-opacity="0.55" stroke-width="1.6" class="flow2"/>
+      <path d="M 790 260 C 870 110, 985 85, 1065 180 C 1120 245, 1175 215, 1230 105" stroke="#4EA88B" stroke-width="1.9" class="flow3"/>
+      <!-- Precision ellipse prism rings -->
+      <ellipse cx="980" cy="162" rx="132" ry="64" transform="rotate(-16 980 162)" stroke="#D98845" stroke-opacity="0.28" stroke-width="1.2"/>
+      <ellipse cx="980" cy="162" rx="164" ry="84" transform="rotate(14 980 162)" stroke="#F4F1EA" stroke-opacity="0.14" stroke-width="1"/>
+      <circle cx="980" cy="162" r="4.5" fill="#D98845"/>
+      <circle cx="980" cy="162" r="14" fill="none" stroke="#D98845" stroke-opacity="0.38" stroke-width="1.2">
+        <animate attributeName="r" values="8;24;8" dur="3.6s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.7;0;0.7" dur="3.6s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <!-- Subtle top accent bar -->
+    <line x1="0" y1="1.5" x2="1200" y2="1.5" stroke="#25282D" stroke-width="1"/>
+    <line x1="56" y1="1.5" x2="290" y2="1.5" stroke="#D98845" stroke-width="2"/>
+
+    <!-- Live studio eyebrow -->
+    <circle class="beacon" cx="64" cy="56" r="4" fill="#4EA88B"/>
+    <text x="80" y="60" fill="#A29F96" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="2.2">PRABHU-LABS.IN &#183; INDIA &#183; CLOUDFLARE EDGE</text>
+
+    <!-- Hexagonal PL Monogram Mark -->
+    <g transform="translate(56, 98) scale(0.92)" fill="none">
+      <path class="logoTrace" d="M54 11.5L15 34V86L60 112L105 86V34L74 16" stroke="#D98845" stroke-width="7.2" stroke-linejoin="miter" stroke-linecap="square"/>
+      <path class="logoTrace" d="M33 83V43L52 32V55L33 66" stroke="#F4F1EA" stroke-width="7.2" stroke-linejoin="miter" stroke-linecap="square"/>
+      <path class="logoTrace" d="M64 18V82L87 68.5" stroke="#D98845" stroke-width="7.2" stroke-linejoin="miter" stroke-linecap="square"/>
+    </g>
+
+    <!-- Typography block -->
+    <text x="192" y="148" fill="#F4F1EA" font-family="Georgia, 'Times New Roman', serif" font-size="54" letter-spacing="-1.2">Prabhu Kumar Yadav</text>
+    <text x="194" y="186" fill="#A29F96" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="18" letter-spacing="0.2">Systems Builder &amp; Edge Automation Architect</text>
+
+    <!-- Animated cycling specialty line -->
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13.5" fill="#D98845" letter-spacing="0.8">
+      <text class="roleCycle1" x="194" y="230">&#8212;  Edge-native web apps &amp; digital commerce (Next.js 15 &#183; Astro 5)</text>
+      <text class="roleCycle2" x="194" y="230">&#8212;  High-throughput Telegram automation (Workers &#183; D1 &#183; KV &#183; MTProto)</text>
+      <text class="roleCycle3" x="194" y="230">&#8212;  Private asset fulfillment &amp; publishing studios (R2 &#183; D1 SQL)</text>
+      <text class="roleCycle4" x="194" y="230">&#8212;  Cross-platform Android apps &amp; lean REST APIs (Capacitor)</text>
+    </g>
+
+    <!-- Bottom subtle metadata bar -->
+    <line x1="56" y1="268" x2="720" y2="268" stroke="#25282D" stroke-width="1"/>
+    <text x="56" y="294" fill="#727069" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" letter-spacing="1.2">7 FEATURED SYSTEMS  &#183;  7 WORKERS  &#183;  4 D1 DATABASES  &#183;  2 R2 BUCKETS</text>
+  </g>
+  <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="17.5" fill="none" stroke="#25282D" stroke-width="1.5"/>
+</svg>
