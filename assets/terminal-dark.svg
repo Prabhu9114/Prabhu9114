@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 210" width="1200" height="210" role="img" aria-label="Prabhu Labs terminal status summary">
+  <defs>
+    <style>
+      .blink { animation: cur 1.1s steps(1) infinite; }
+      .ln1 { opacity: 0; animation: fadeIn 0.5s ease forwards 0.2s; }
+      .ln2 { opacity: 0; animation: fadeIn 0.5s ease forwards 0.9s; }
+      .ln3 { opacity: 0; animation: fadeIn 0.5s ease forwards 1.6s; }
+      .ln4 { opacity: 0; animation: fadeIn 0.5s ease forwards 2.3s; }
+      .ln5 { opacity: 0; animation: fadeIn 0.5s ease forwards 3.0s; }
+      @keyframes cur { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+      @keyframes fadeIn { to { opacity: 1; } }
+    </style>
+  </defs>
+  <rect width="1200" height="210" rx="16" fill="#0C0D0F" stroke="#25282D" stroke-width="1.5"/>
+  <rect width="1200" height="38" rx="16" fill="#141619"/>
+  <rect x="0" y="22" width="1200" height="16" fill="#141619"/>
+  <line x1="0" y1="38" x2="1200" y2="38" stroke="#25282D" stroke-width="1"/>
+  <circle cx="24" cy="19" r="5" fill="#D98845"/>
+  <circle cx="42" cy="19" r="5" fill="#727069" fill-opacity="0.45"/>
+  <circle cx="60" cy="19" r="5" fill="#4EA88B"/>
+  <text x="600" y="23" text-anchor="middle" fill="#727069" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" letter-spacing="1.2">termux &#8212; prabhu-labs-cli</text>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14">
+    <text class="ln1" x="32" y="76"><tspan fill="#D98845">$</tspan> <tspan fill="#F4F1EA">prabhu-labs --status</tspan></text>
+    <text class="ln2" x="32" y="106" fill="#A29F96">&#8250; Portal:   <tspan fill="#F4F1EA">https://prabhu-labs.in</tspan>  <tspan fill="#4EA88B">[200 OK &#183; HSTS &#183; CSP]</tspan></text>
+    <text class="ln3" x="32" y="134" fill="#A29F96">&#8250; Commerce: <tspan fill="#F4F1EA">BookNest</tspan> &#183; <tspan fill="#F4F1EA">writeograph.in</tspan> &#183; <tspan fill="#F4F1EA">Sajiya's Cake</tspan></text>
+    <text class="ln4" x="32" y="162" fill="#A29F96">&#8250; Bots:     <tspan fill="#F4F1EA">@OmniPost_Cloud_bot</tspan> &#183; <tspan fill="#F4F1EA">@Quick_Join_Bot</tspan> &#183; <tspan fill="#F4F1EA">@prabhulabs_bot</tspan></text>
+    <text class="ln5" x="32" y="190"><tspan fill="#D98845">$</tspan> <tspan fill="#4EA88B">All edge workers healthy. Ready to build.</tspan> <tspan class="blink" fill="#D98845">&#9608;</tspan></text>
+  </g>
+</svg>
